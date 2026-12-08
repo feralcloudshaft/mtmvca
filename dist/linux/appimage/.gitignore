@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# downloaded/created during build
+openjfx-jmods.zip
+*.jmod
+Cryptomator.AppDir
+*.AppImage
+*.AppImage.zsync
